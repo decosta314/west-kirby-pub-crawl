@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f2f2b" />
+    <meta name="description" content="A mobile-first passport-style pub crawl for the West Kirby line." />
+    <title>West Kirby Line Pub Crawl</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./public/icons/icon-192.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Passport to the line</p>
+          <h1>West Kirby Line Pub Crawl</h1>
+          <p class="hero-text">A polished, installable pub-trail companion with local progress saved right on your device.</p>
+        </div>
+        <button id="install-btn" class="install-btn" hidden>Install app</button>
+      </header>
+
+      <section class="summary-card">
+        <div class="progress-card">
+          <div class="progress-meta">
+            <span>Progress</span>
+            <strong id="progress-value">0%</strong>
+          </div>
+          <div class="progress-bar" aria-label="Progress bar">
+            <div id="progress-fill"></div>
+          </div>
+          <p id="completion-detail">No stops visited yet.</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <h2>Leaderboard</h2>
+            <ol id="leaderboard-list"></ol>
+          </article>
+          <article class="stat-card">
+            <h2>Best pub</h2>
+            <p id="best-pub">—</p>
+          </article>
+          <article class="stat-card">
+            <h2>Worst pub</h2>
+            <p id="worst-pub">—</p>
+          </article>
+          <article class="stat-card">
+            <h2>Average rating</h2>
+            <p id="average-rating">0.0</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="station-list" class="station-list"></section>
+    </div>
+
+    <div id="confetti-layer" aria-hidden="true"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
